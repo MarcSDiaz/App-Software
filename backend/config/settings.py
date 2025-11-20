@@ -10,7 +10,8 @@ class Settings:
     """Configuración de la aplicación"""
     
     # Base de datos
-    DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./ropafy.db?check_same_thread=False")
+    DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./ropafy.db")
+
 
     # Seguridad
     SECRET_KEY: str = os.getenv("SECRET_KEY", "ropafy_secret_key_2025")
