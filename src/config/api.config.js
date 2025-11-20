@@ -7,8 +7,7 @@
  */
 
 // URL base del backend Python
-export const API_BASE_URL = import.meta.env.VITE_API_URL + '/api';
-
+export const API_BASE_URL = 'https://ropafy-backend.onrender.com/api';
 
 // MODO DESARROLLO: Usar datos mock (cambiar a false cuando el backend esté corriendo)
 export const USE_MOCK_DATA = false; // ← Backend corriendo en http://localhost:8000
